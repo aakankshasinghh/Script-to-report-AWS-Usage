@@ -1,0 +1,69 @@
+
+ubuntu@ip-172-31-38-158:~$ sudo snap install aws-cli
+error: This revision of snap "aws-cli" was published using classic confinement and thus may perform
+       arbitrary system changes outside of the security sandbox that snaps are usually confined to,
+       which may put your system at risk.
+
+       If you understand and want to proceed repeat the command including --classic.
+ubuntu@ip-172-31-38-158:~$ sudo snap install aws-cli --classic
+aws-cli (v2/stable) 2.27.53 from Amazon Web Services (aws✓) installed
+ubuntu@ip-172-31-38-158:~$ aws
+
+usage: aws [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
+
+  aws help
+  aws <command> help
+  aws <command> <subcommand> help
+
+aws: error: the following arguments are required: command
+
+ubuntu@ip-172-31-38-158:~$ aws configure
+AWS Access Key ID [None]: A*****8**8**8**8
+AWS Secret Access Key [None]: E************************
+Default region name [None]: eu-north-1
+Default output format [None]: json
+ubuntu@ip-172-31-38-158:~$ aws
+
+usage: aws [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
+
+  aws help
+  aws <command> help
+  aws <command> <subcommand> help
+
+aws: error: the following arguments are required: command
+
+ubuntu@ip-172-31-38-158:~$ ./files.sh
+2025-08-23 17:39:51 tha1
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-07741ef40c5ed5c63",
+            "OwnerId": "961906079109",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2025-08-24T09:35:34+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-044760d99cfd540d1"
+                            }
+                        }
+                    ],
+                    "ClientToken": "7781b3f4-204f-4f67-8d01-827105669059",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Attachment": {
+                                "AttachTime": "2025-08-24T09:35:33+00:00",
+                                "AttachmentId": "eni-attach-02ef4131412c5ff6e",
+                                "DeleteOnTermination": true,
+:
